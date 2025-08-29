@@ -1,2 +1,2 @@
 # React_Course
-Projects and exercises from a comprehensive React course. I've built a variety of applications to demonstrate my skills in React Router, Redux, React Query, and Next.js, showcasing my ability to create modern, dynamic web applications.
+A collection of exercises and projects completed during 'The Ultimate React Course 2024' by Jonas Schmedtmann. This repository showcases my proficiency in modern React development, including state management with React Query and Redux, data fetching from APIs, and building server-side rendered applications with Next.js. Projects demonstrate hands-on experience with tools like Tailwind CSS and Supabase.
